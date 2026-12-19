@@ -4,10 +4,10 @@ Prototype de jeu d'OOE STUDIO : déneiger un chalet de montagne à Zermatt, puis
 
 Cette version est faite pour les testeurs : elle s'ouvre dans le navigateur, sans compte. Le navigateur garde la partie tout seul.
 
-- **iPhone (tactile) :** https://theroxer17.github.io/shovel-the-world/
-- **PC (clavier et souris) :** https://theroxer17.github.io/shovel-the-world/pc.html
+- **iPhone (tactile) :** https://theroxer17.github.io/Shovel-The-World/
+- **PC (clavier et souris) :** https://theroxer17.github.io/Shovel-The-World/pc.html
 
-Sur iPhone, dans Safari, touchez Partager puis « Sur l'écran d'accueil » : le jeu s'ouvre alors comme une app, et la partie y est gardée même après des semaines sans jouer.
+Sur iPhone, le mieux est d'ajouter le jeu à l'écran d'accueil avant de jouer : dans Safari, touchez Partager puis « Sur l'écran d'accueil », et jouez toujours depuis l'icône. La partie y est gardée même après des semaines sans jouer. (L'app de l'écran d'accueil a sa propre mémoire, séparée de Safari : une partie commencée dans Safari s'y déplace avec « Copier le code de ma partie », puis « Reprendre avec mon code ».)
 
 ## Crédits
 
